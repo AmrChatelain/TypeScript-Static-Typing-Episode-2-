@@ -1,0 +1,7 @@
+{
+    "compilerOptions": {
+        "target": "esnext", // targeting the latest J.S to be able to use new syntax
+        "watch": true, // to Auto save
+        "lib": ["DOM", "ES2024"]
+    }
+}

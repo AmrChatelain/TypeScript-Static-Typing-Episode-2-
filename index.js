@@ -1,5 +1,5 @@
 /**
- *  *info:TypeScript expands the existing JavaScript syntax, adding new features and capabilities.
+ *  * to make this file in the terminal (tsc index.ts)
  * *info:In fact, you can write plain JavaScript code in TypeScript files, and it will still work
 
 **info: Static Typing:

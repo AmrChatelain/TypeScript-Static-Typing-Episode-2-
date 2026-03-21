@@ -20,3 +20,17 @@ function TotalPrice(price: number, taxes: number){
 TotalPrice(5,10); // runs normal
 
 TotalPrice('5','10'); // gives an error (type 'string' is not assignable to parameter of number.)
+
+// ** NOTE: that giving the value any will make TS very flexible
+
+interface person {
+    first: string, // makes it required
+    last: string,  // makes it required
+    [key: string]: any // let us add any additional properties we want to add later
+}
+
+const person ={
+    first: 'mark',
+    last: 'jeff',
+    happy:true
+}
